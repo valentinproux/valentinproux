@@ -2,7 +2,7 @@
 
 I build the whole chain, from raw company data to AI agents people use: data platforms, knowledge and retrieval layers, LLM agents, evaluation, and the path to production.
 
-- **EDF Trading** · Applied AI Engineer: an agentic analyst for energy traders, with a two-level knowledge layer, hybrid table retrieval and an architecture chosen through research on real usage.
+- **EDF - Optimisation & Trading Team** · Applied AI Engineer: an agentic analyst for energy traders, with a two-level knowledge layer, hybrid table retrieval and an architecture chosen through research on real usage.
 - **Andera Partners** · Data & AI Engineer: a data platform built from scratch (about 30 sources, 150+ dbt models) and AI agents wired into its gold layer through MCP.
 - **Research** · RL-trained search agents (Search-R1) against fixed RAG / ReAct / IRCoT harnesses; preprint being submitted to arXiv.
 
