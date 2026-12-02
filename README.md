@@ -1,4 +1,4 @@
-### Valentin Proux · Applied AI & Data Engineer
+### Valentin Proux · Data Scientist & Applied AI Engineer
 
 I build the whole chain, from raw company data to AI agents people use: data platforms, knowledge and retrieval layers, LLM agents, evaluation, and the path to production.
 
