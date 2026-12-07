@@ -19,6 +19,6 @@ MSc Information Systems Engineering & Artificial Intelligence, Université Paris
 | [rag-retrieval-energie-fr](https://github.com/valentinproux/rag-retrieval-energie-fr) | Lexical, dense and hybrid retrieval for French RAG, with rigorous statistics |
 | [hackathon-comparia](https://github.com/valentinproux/hackathon-comparia) | Auditing the French public LLM arena for Goodhart effects and style bias |
 | [llm-self-recognition](https://github.com/valentinproux/llm-self-recognition) | Do LLMs recognise their own outputs? 13 open models |
-| [slm-tool-router](https://github.com/valentinproux/slm-tool-router) | Tool selection with a small open model, deterministic sandbox, QLoRA |
+| [quant-cross-section](https://github.com/valentinproux/quant-cross-section) | What survives? Point-in-time S&P 500 research: pre-registered trials, deflated Sharpe, ML/DL volatility, LLM text signals |
 
 Python · PyTorch · LangGraph · LangChain · Google ADK · LiteLLM · MCP · Qdrant · FAISS · vLLM · TRL · FastAPI · Docker · GitHub Actions · dbt · PySpark · Airflow · AWS
