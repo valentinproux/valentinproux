@@ -8,7 +8,7 @@ I build the whole chain, from raw company data to AI agents people use: data pla
 
 MSc Information Systems Engineering & Artificial Intelligence, Université Paris Dauphine-PSL.
 
-**Portfolio: [valentinproux.github.io](https://valentinproux.github.io)** · [LinkedIn](https://www.linkedin.com/in/valentin-proux-5496a8279/) · valentinn.prx@gmail.com
+**Portfolio: [valentinproux.github.io](https://valentinproux.github.io)** · [LinkedIn](https://www.linkedin.com/in/valentin-proux-5496a8279/) · valentinproux2@gmail.com
 
 #### Selected repositories
 
